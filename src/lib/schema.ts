@@ -16,6 +16,12 @@
 import { negocio, enderecoLinhaUnica, SITE_URL } from "@/data/negocio";
 import { equipeData } from "@/data/equipe";
 import {
+  todosPacotes,
+  itensPorExtenso,
+  precoAvulso,
+  type Pacote,
+} from "@/data/pacotes";
+import {
   catalogoServicos,
   duracaoISO,
   type Servico,
@@ -69,6 +75,23 @@ function ofertaServico(servico: Servico) {
   };
 }
 
+function ofertaPacote(pacote: Pacote) {
+  return {
+    "@type": "Offer",
+    name: `Pacote mensal ${pacote.titulo}`,
+    description: `${itensPorExtenso(pacote).join(" + ")} por mês. Preço avulso: R$ ${precoAvulso(pacote).toFixed(2).replace(".", ",")}.`,
+    price: pacote.preco.toFixed(2),
+    priceCurrency: negocio.moeda,
+    url: `${SITE_URL}/servicos#pacotes-mensais`,
+    availability: "https://schema.org/InStock",
+    itemOffered: {
+      "@type": "Service",
+      name: `Pacote mensal ${pacote.titulo}`,
+      provider: { "@id": ID_NEGOCIO },
+    },
+  };
+}
+
 /** LocalBusiness (HairSalon) — o schema mais importante do site. */
 export function schemaNegocio() {
   return {
@@ -116,11 +139,18 @@ export function schemaNegocio() {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Serviços da Dom Elii Barbershop",
-      itemListElement: catalogoServicos.map((categoria) => ({
-        "@type": "OfferCatalog",
-        name: categoria.categoria,
-        itemListElement: categoria.servicos.map(ofertaServico),
-      })),
+      itemListElement: [
+        ...catalogoServicos.map((categoria) => ({
+          "@type": "OfferCatalog",
+          name: categoria.categoria,
+          itemListElement: categoria.servicos.map(ofertaServico),
+        })),
+        {
+          "@type": "OfferCatalog",
+          name: "Pacotes mensais",
+          itemListElement: todosPacotes.map(ofertaPacote),
+        },
+      ],
     },
     potentialAction: {
       "@type": "ReserveAction",
