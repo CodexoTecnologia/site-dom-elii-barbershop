@@ -95,15 +95,15 @@ export function ServicesSection({ limite }: Props) {
       className="secao-adiada w-full bg-[#0A0A0A] pt-24 pb-16 md:pb-32 z-20 border-t border-white/5"
     >
       <div className="container mx-auto px-6 md:px-12">
-        <div className="flex flex-col mb-16 text-center md:text-left">
-          <p className="text-xs font-bold text-zinc-400 tracking-[0.3em] uppercase mb-6 flex items-center justify-center md:justify-start gap-4">
+        <div className="flex flex-col mb-16 text-left">
+          <p className="text-xs font-bold text-zinc-400 tracking-[0.3em] uppercase mb-6 flex items-center justify-start gap-4">
             <span className="w-12 h-px bg-zinc-700" /> Serviços
           </p>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter text-white uppercase leading-[1.1]">
             Preços da <br className="hidden md:block" />
             <span className="text-zinc-500">barbearia.</span>
           </h2>
-          <p className="mt-6 text-zinc-400 font-light max-w-lg mx-auto md:mx-0">
+          <p className="mt-6 text-zinc-400 font-light max-w-lg">
             Conheça cada serviço, o tempo que leva e o valor. Escolha um abaixo
             para agendar o seu horário.
           </p>
@@ -117,7 +117,7 @@ export function ServicesSection({ limite }: Props) {
               ))}
             </div>
 
-            <div className="mt-14 flex justify-center">
+            <div className="mt-14 flex justify-start md:justify-center">
               <Link
                 href="/servicos"
                 className="group flex items-center gap-4 text-xs font-bold text-white uppercase tracking-widest hover:text-amber-100/80 transition-colors"

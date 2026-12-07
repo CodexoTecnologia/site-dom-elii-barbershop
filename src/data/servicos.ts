@@ -1,7 +1,7 @@
 /**
  * CATÁLOGO DE SERVIÇOS — fonte única da verdade.
  *
- * Preços e durações espelham o Booksy (última sincronização: 08/08/2026).
+ * Preços e durações espelham o Booksy (última sincronização: 07/12/2026).
  * Alimenta ao mesmo tempo: página /servicos, seção da home, JSON-LD
  * (OfferCatalog + Offer) e o cálculo de faixa de preço.
  *
@@ -43,7 +43,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Pacote completo",
         descricao:
           "Cabelo, barba e sobrancelha no mesmo horário, em 1h15. Sai mais barato que os três separados.",
-        preco: 105,
+        preco: 115,
         duracaoMin: 75,
         imagem: "/clientes/cabelo-e-barba-2.jpeg",
       },
@@ -53,7 +53,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "O combo mais pedido",
         descricao:
           "Corte de cabelo mais barba desenhada na navalha, com opção de toalha quente. Leva 1 hora e sai mais barato que os dois separados.",
-        preco: 90,
+        preco: 100,
         duracaoMin: 60,
         imagem: "/clientes/barba-1.jpeg",
       },
@@ -63,7 +63,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Sem barba, rosto alinhado",
         descricao:
           "Corte de cabelo mais o desenho da sobrancelha na navalha. Bom para quem não usa barba e quer o rosto alinhado.",
-        preco: 64.9,
+        preco: 69.9,
         duracaoMin: 45,
         imagem: "/clientes/corte-e-sobrancelha-1.jpeg",
       },
@@ -73,7 +73,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Corte com desenho",
         descricao:
           "Corte de cabelo com desenho feito à navalha, do traço simples ao projeto autoral. O valor varia conforme a complexidade do desenho.",
-        preco: 64.9,
+        preco: 69.9,
         apartirDe: true,
         duracaoMin: 45,
         imagem: "/clientes/corte-4.jpeg",
@@ -91,7 +91,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Degradê, Social ou Tesoura",
         descricao:
           "Degradê, social ou tesoura, conforme o seu tipo de cabelo e a sua rotina. Leva 30 minutos.",
-        preco: 49.9,
+        preco: 55,
         duracaoMin: 30,
         imagem: "/clientes/corte-6.jpeg",
       },
@@ -101,7 +101,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Barboterapia com toalha no vapor",
         descricao:
           "Contorno na navalha com toalha quente e óleo. A toalha no vapor é opcional, e não muda o preço.",
-        preco: 45,
+        preco: 50,
         duracaoMin: 30,
         imagem: "/clientes/barba-e-toalha-1.jpeg",
       },
@@ -139,7 +139,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Branco ou Cinza",
         descricao:
           "Descoloração para chegar ao branco ou cinza. O valor e o tempo dependem do comprimento e do histórico químico do seu cabelo.",
-        preco: 100,
+        preco: 120,
         apartirDe: true,
         duracaoMin: 30,
         imagem: "/clientes/platinado-1.jpeg",
@@ -150,7 +150,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Mechas e contraste",
         descricao:
           "Mechas para criar contraste, com transição natural entre a raiz e as pontas.",
-        preco: 100,
+        preco: 120,
         apartirDe: true,
         duracaoMin: 45,
         imagem: "/clientes/luzes-1.jpeg",
@@ -161,8 +161,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "De 5 a 10 minutos",
         descricao:
           "Aplicação de 5 a 10 minutos para alinhar o fio. Não compatível com cabelo que já recebeu amônia.",
-        preco: 40,
-        apartirDe: true,
+        preco: 45,
         duracaoMin: 20,
       },
       {
@@ -180,7 +179,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Limpeza profunda",
         descricao:
           "Remove cravos, oleosidade e impurezas. Combina bem com a barba no mesmo horário.",
-        preco: 20,
+        preco: 25,
         duracaoMin: 15,
       },
       {
@@ -189,7 +188,7 @@ export const catalogoServicos: CategoriaServico[] = [
         subtitulo: "Depois da química",
         descricao:
           "Repõe o que a química tirou. Indicada depois de platinado e luzes, ou para cabelo ressecado.",
-        preco: 20,
+        preco: 25,
         duracaoMin: 15,
       },
     ],

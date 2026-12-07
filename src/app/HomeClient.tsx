@@ -2,12 +2,20 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import {
+  ArrowRight,
+  CalendarCheck,
+  Clock,
+  MessageCircle,
+  Receipt,
+  ShoppingBag,
+} from "lucide-react";
 import { useRef } from "react";
 import { VideoFundo } from "@/components/ui/VideoFundo";
 import { Revelar } from "@/components/ui/Revelar";
 import { useScrollProgresso } from "@/hooks/useScrollProgresso";
 import { ServicesSection } from "@/components/sections/ServicesSection";
+import { PacotesSection } from "@/components/sections/PacotesSection";
 import { GaleriaSection } from "@/components/sections/GaleriaSection";
 import { EquipeSection } from "@/components/sections/EquipeSection";
 import { ParceirosSection } from "@/components/sections/ParceirosSection";
@@ -117,27 +125,79 @@ export function HomeClient() {
                 <span className="text-zinc-500">o atendimento.</span>
               </h2>
 
-              <p className="text-zinc-400 text-lg font-light leading-relaxed mb-8 max-w-md">
+              {/*
+                O texto é o mesmo de antes, só fatiado: frase de localização
+                sozinha, as duas formas de chegar lado a lado e cada
+                diferencial com título curto em negrito — quem só passa o
+                olho lê os títulos e já entende.
+              */}
+              <p className="text-zinc-300 text-lg font-light leading-relaxed mb-6 max-w-md">
                 Ficamos no Boa Vista, em CWB, e atendemos clientes de toda a
-                cidade. Agendando você garante o horário e escolhe o barbeiro.
-                Chegando sem agendar, atendemos se houver janela livre na
-                agenda do dia.
+                cidade.
               </p>
 
-              <ul className="flex flex-col gap-4 max-w-md">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-10 max-w-md">
                 {[
-                  "Antes de começar, entendemos seu tipo de cabelo, sua rotina e o que você quer transmitir. A máquina vem depois disso.",
-                  "Preço fechado antes de começar. Serviço de valor variável é orçado na avaliação, nunca no fim.",
-                  "Loja dentro da barbearia: pomada, cera, perfume, roupa e peças impressas em 3D, de chaveiro a objeto de decoração. E geladeira com bebida gelada para acompanhar o corte.",
-                ].map((item) => (
-                  <li
-                    key={item}
-                    className="flex gap-3 text-zinc-300 font-light leading-relaxed"
+                  {
+                    Icone: CalendarCheck,
+                    titulo: "Agendando",
+                    texto: "Você garante o horário e escolhe o barbeiro.",
+                  },
+                  {
+                    Icone: Clock,
+                    titulo: "Sem agendar",
+                    texto: "Atendemos se houver janela livre na agenda do dia.",
+                  },
+                ].map(({ Icone, titulo, texto }) => (
+                  <div
+                    key={titulo}
+                    className="rounded-sm border border-white/10 bg-white/[0.03] p-4"
                   >
-                    <span aria-hidden="true" className="text-zinc-500 mt-1">
-                      —
+                    <p className="flex items-center gap-2 text-white text-sm font-bold uppercase tracking-wider mb-1">
+                      <Icone aria-hidden="true" className="h-4 w-4 text-zinc-400" />
+                      {titulo}
+                    </p>
+                    <p className="text-zinc-400 text-sm font-light leading-relaxed">
+                      {texto}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <ul className="flex flex-col gap-6 max-w-md">
+                {[
+                  {
+                    Icone: MessageCircle,
+                    titulo: "Conversa antes do corte",
+                    texto:
+                      "Entendemos seu tipo de cabelo, sua rotina e o que você quer transmitir. A máquina vem depois disso.",
+                  },
+                  {
+                    Icone: Receipt,
+                    titulo: "Preço fechado antes de começar",
+                    texto:
+                      "Serviço de valor variável é orçado na avaliação, nunca no fim.",
+                  },
+                  {
+                    Icone: ShoppingBag,
+                    titulo: "Loja e bebida gelada",
+                    texto:
+                      "Pomada, cera, perfume, roupa e peças impressas em 3D, de chaveiro a objeto de decoração. E geladeira com bebida gelada para acompanhar o corte.",
+                  },
+                ].map(({ Icone, titulo, texto }) => (
+                  <li key={titulo} className="flex gap-4">
+                    <span
+                      aria-hidden="true"
+                      className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full border border-white/15 text-white"
+                    >
+                      <Icone className="h-4 w-4" />
                     </span>
-                    <span>{item}</span>
+                    <div>
+                      <p className="text-white font-bold mb-1">{titulo}</p>
+                      <p className="text-zinc-400 font-light leading-relaxed">
+                        {texto}
+                      </p>
+                    </div>
                   </li>
                 ))}
               </ul>
@@ -178,6 +238,9 @@ export function HomeClient() {
 
       {/* DOBRA 3: SERVIÇOS COM PREÇO */}
       <ServicesSection limite={6} />
+
+      {/* DOBRA 3B: PACOTES MENSAIS — logo após o preço avulso, que é a base da comparação */}
+      <PacotesSection resumo />
 
       {/* DOBRA 4: GALERIA HORIZONTAL */}
       <GaleriaSection />

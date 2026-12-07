@@ -26,15 +26,15 @@ export function EquipeSection() {
       className="secao-adiada relative w-full bg-[#0A0A0A] py-24 md:py-32 border-t border-white/5 z-20"
     >
       <div className="container mx-auto px-6 md:px-12">
-        <div className="flex flex-col mb-16 text-center md:text-left">
-          <p className="text-xs font-bold text-zinc-400 tracking-[0.3em] uppercase mb-6 flex items-center justify-center md:justify-start gap-4">
+        <div className="flex flex-col mb-16 text-left">
+          <p className="text-xs font-bold text-zinc-400 tracking-[0.3em] uppercase mb-6 flex items-center justify-start gap-4">
             <span className="w-12 h-px bg-zinc-700" /> A equipe
           </p>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter text-white uppercase leading-[1.1]">
             Barbeiros em <br className="hidden md:block" />
             <span className="text-zinc-500">Curitiba.</span>
           </h2>
-          <p className="mt-6 text-zinc-400 font-light max-w-lg mx-auto md:mx-0">
+          <p className="mt-6 text-zinc-400 font-light max-w-lg">
             Você escolhe com quem quer ser atendido na hora de agendar.
           </p>
         </div>
@@ -140,7 +140,7 @@ export function EquipeSection() {
           </Revelar>
         </div>
 
-        <div className="mt-14 flex justify-center md:justify-start">
+        <div className="mt-14 flex justify-start">
           <a
             href={negocio.links.booksy}
             target="_blank"

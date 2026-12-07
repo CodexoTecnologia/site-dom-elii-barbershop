@@ -10,6 +10,15 @@
  * atualizam sozinhos.
  */
 
+import { precoEmReais, todosServicos } from "./servicos";
+import { gruposPacotes } from "./pacotes";
+
+/** Preço atual do serviço, direto do catálogo — nada de valor digitado aqui. */
+const p = (slug: string) =>
+  precoEmReais(todosServicos.find((s) => s.slug === slug)!.preco);
+
+const pacoteCortes = gruposPacotes.find((g) => g.slug === "cortes")!.pacotes[0];
+
 export type ItemFaq = { pergunta: string; resposta: string };
 
 export const faqData: ItemFaq[] = [
@@ -31,12 +40,16 @@ export const faqData: ItemFaq[] = [
   {
     pergunta: "Quanto custa um corte de cabelo?",
     resposta:
-      "O corte de cabelo custa R$ 49,90 e leva cerca de 30 minutos. O combo cabelo e barba sai por R$ 90,00, e o pacote com cabelo, barba e sobrancelha por R$ 105,00. A tabela completa está na página de preços.",
+      `O corte de cabelo custa ${p("corte-de-cabelo")} e leva cerca de 30 minutos. O combo cabelo e barba sai por ${p("cabelo-e-barba")}, e o pacote com cabelo, barba e sobrancelha por ${p("cabelo-barba-e-sobrancelha")}. A tabela completa está na página de preços.`,
   },
   {
     pergunta: "Quanto um barbeiro cobra em Curitiba?",
     resposta:
-      "Na Dom Elii Barbershop, em Curitiba, o corte de cabelo custa R$ 49,90, a barba R$ 45,00 e o combo cabelo e barba R$ 90,00. Serviços rápidos como pezinho e sobrancelha saem por R$ 20,00. A tabela completa dos 17 serviços está na página de preços.",
+      `Na Dom Elii Barbershop, em Curitiba, o corte de cabelo custa ${p("corte-de-cabelo")}, a barba ${p("barba")} e o combo cabelo e barba ${p("cabelo-e-barba")}. Serviços rápidos como pezinho e sobrancelha saem por ${p("sobrancelha")}. A tabela completa dos ${todosServicos.length} serviços está na página de preços.`,
+  },
+  {
+    pergunta: "A Dom Elii tem pacote mensal ou plano de assinatura?",
+    resposta: `Sim. A Dom Elii Barbershop tem pacotes mensais com cerca de 20% de desconto sobre o preço avulso, para cortes, barbas, combos de cabelo e barba e combos completos. O pacote de ${pacoteCortes.titulo.toLowerCase()}, por exemplo, sai por ${precoEmReais(pacoteCortes.preco)}. Os pacotes são contratados pelo WhatsApp e estão listados na página de preços.`,
   },
   {
     pergunta: "Como saber se o barbeiro é bom?",
@@ -111,6 +124,6 @@ export const faqData: ItemFaq[] = [
   {
     pergunta: "Quanto tempo demora um platinado?",
     resposta:
-      "A sessão de platinado começa em 30 minutos, mas o tempo real depende do comprimento e do histórico químico do cabelo. O valor parte de R$ 100,00 e é confirmado na avaliação, antes de iniciar o procedimento.",
+      "A sessão de platinado começa em 30 minutos, mas o tempo real depende do comprimento e do histórico químico do cabelo. O valor parte de R$ 120,00 e é confirmado na avaliação, antes de iniciar o procedimento.",
   },
 ];

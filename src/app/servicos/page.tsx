@@ -3,15 +3,17 @@ import { ServicosClient } from "./ServicosClient";
 import { JsonLd } from "@/components/JsonLd";
 import { schemaBreadcrumb } from "@/lib/schema";
 import { criarMetadata } from "@/lib/seo";
-import { precoEmReais, precoMinimo } from "@/data/servicos";
+import { precoEmReais, precoMinimo, todosServicos } from "@/data/servicos";
+
+const precoCorte = todosServicos.find((s) => s.slug === "corte-de-cabelo")!.preco;
 
 export const metadata: Metadata = criarMetadata({
   titulo: "Preços de Barbearia em Curitiba",
-  descricao: `Tabela de preços da Dom Elii Barbershop, em Curitiba: corte de cabelo a partir de ${precoEmReais(
-    49.9
-  )}, barba, platinado, luzes, sobrancelha e limpeza de pele desde ${precoEmReais(
+  descricao: `Tabela de preços da Dom Elii Barbershop, em Curitiba: corte de cabelo por ${precoEmReais(
+    precoCorte
+  )}, barba, platinado, luzes, sobrancelha e outros serviços desde ${precoEmReais(
     precoMinimo
-  )}. Veja a tabela completa.`,
+  )}, e pacotes mensais com cerca de 20% de desconto.`,
   caminho: "/servicos",
 });
 

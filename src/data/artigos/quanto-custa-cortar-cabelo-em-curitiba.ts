@@ -36,7 +36,7 @@ export const artigo: Artigo = {
     {
       tipo: "p",
       texto:
-        "Na Dom Elii, no Boa Vista, o corte de cabelo custa R$ 49,90 e leva cerca de 30 minutos. Cabelo e barba juntos saem por R$ 90,00, em uma hora.",
+        "Na Dom Elii, no Boa Vista, o corte de cabelo custa R$ 55,00 e leva cerca de 30 minutos. Cabelo e barba juntos saem por R$ 100,00, em uma hora.",
     },
     {
       tipo: "imagem",
@@ -84,7 +84,7 @@ export const artigo: Artigo = {
     {
       tipo: "p",
       texto:
-        "Uma conta que quase ninguém faz: quem corta a cada três semanas vai à barbearia cerca de 17 vezes por ano. A R$ 49,90, dá R$ 848 no ano, algo como R$ 70 por mês. A diferença entre uma barbearia de R$ 40 e uma de R$ 50 é de R$ 14 mensais — menos que uma pizza.",
+        "Uma conta que quase ninguém faz: quem corta a cada três semanas vai à barbearia cerca de 17 vezes por ano. A R$ 55,00, dá R$ 935 no ano, algo como R$ 78 por mês. Comparado a um corte de R$ 40, a diferença é de R$ 15 por visita: R$ 255 no ano, cerca de R$ 21 por mês — menos que uma pizza.",
     },
     {
       tipo: "p",
@@ -94,7 +94,7 @@ export const artigo: Artigo = {
     {
       tipo: "destaque",
       titulo: "A conta que quase ninguém faz",
-      texto: "Entre uma barbearia de R$ 40 e uma de R$ 50, a diferença é de cerca de R$ 14 por mês. Vale escolher pelo resultado, não pela tabela.",
+      texto: "Pagar R$ 55 em vez de R$ 40 por corte custa cerca de R$ 21 a mais por mês. Vale escolher pelo resultado, não pela tabela.",
     },
     { tipo: "h2", texto: "O que perguntar antes de agendar" },
     {

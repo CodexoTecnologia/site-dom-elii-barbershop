@@ -4,6 +4,7 @@ import Link from "next/link";
 import { FundoHero } from "@/components/ui/FundoHero";
 import { ArrowRight } from "lucide-react";
 import { ServicesSection } from "@/components/sections/ServicesSection";
+import { PacotesSection } from "@/components/sections/PacotesSection";
 import {
   catalogoServicos,
   precoEmReais,
@@ -59,6 +60,12 @@ export function ServicosClient() {
                   {bloco.categoria}
                 </a>
               ))}
+              <a
+                href="#pacotes-mensais"
+                className="text-xs font-bold uppercase tracking-widest text-white border border-white/30 px-4 py-2 rounded-sm hover:bg-white hover:text-black transition-colors"
+              >
+                Pacotes mensais
+              </a>
             </div>
           </div>
         </div>
@@ -81,6 +88,9 @@ export function ServicosClient() {
           confirmada com você antes do serviço.
         </p>
       </div>
+
+      {/* PACOTES MENSAIS */}
+      <PacotesSection />
 
       {/* CTA FINAL */}
       <section className="w-full py-24 border-t border-white/5 text-center">
