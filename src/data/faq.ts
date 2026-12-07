@@ -31,12 +31,12 @@ export const faqData: ItemFaq[] = [
   {
     pergunta: "Quanto custa um corte de cabelo?",
     resposta:
-      "O corte de cabelo custa R$ 49,90 e leva cerca de 30 minutos. O combo cabelo e barba sai por R$ 90,00, e o pacote com cabelo, barba e sobrancelha por R$ 105,00. A tabela completa está na página de preços.",
+      "O corte de cabelo custa R$ 55,00 e leva cerca de 30 minutos. O combo cabelo e barba sai por R$ 100,00, e o pacote com cabelo, barba e sobrancelha por R$ 115,00. A tabela completa está na página de preços.",
   },
   {
     pergunta: "Quanto um barbeiro cobra em Curitiba?",
     resposta:
-      "Na Dom Elii Barbershop, em Curitiba, o corte de cabelo custa R$ 49,90, a barba R$ 45,00 e o combo cabelo e barba R$ 90,00. Serviços rápidos como pezinho e sobrancelha saem por R$ 20,00. A tabela completa dos 17 serviços está na página de preços.",
+      "Na Dom Elii Barbershop, em Curitiba, o corte de cabelo custa R$ 55,00, a barba R$ 50,00 e o combo cabelo e barba R$ 100,00. Serviços rápidos como pezinho e sobrancelha saem por R$ 20,00. A tabela completa dos 17 serviços está na página de preços.",
   },
   {
     pergunta: "Como saber se o barbeiro é bom?",
@@ -111,6 +111,6 @@ export const faqData: ItemFaq[] = [
   {
     pergunta: "Quanto tempo demora um platinado?",
     resposta:
-      "A sessão de platinado começa em 30 minutos, mas o tempo real depende do comprimento e do histórico químico do cabelo. O valor parte de R$ 100,00 e é confirmado na avaliação, antes de iniciar o procedimento.",
+      "A sessão de platinado começa em 30 minutos, mas o tempo real depende do comprimento e do histórico químico do cabelo. O valor parte de R$ 120,00 e é confirmado na avaliação, antes de iniciar o procedimento.",
   },
 ];
