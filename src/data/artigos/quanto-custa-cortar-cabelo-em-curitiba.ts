@@ -84,7 +84,7 @@ export const artigo: Artigo = {
     {
       tipo: "p",
       texto:
-        "Uma conta que quase ninguém faz: quem corta a cada três semanas vai à barbearia cerca de 17 vezes por ano. A R$ 55,00, dá R$ 935 no ano, algo como R$ 78 por mês. A diferença entre uma barbearia de R$ 40 e uma de R$ 50 é de R$ 14 mensais — menos que uma pizza.",
+        "Uma conta que quase ninguém faz: quem corta a cada três semanas vai à barbearia cerca de 17 vezes por ano. A R$ 55,00, dá R$ 935 no ano, algo como R$ 78 por mês. Comparado a um corte de R$ 40, a diferença é de R$ 15 por visita: R$ 255 no ano, cerca de R$ 21 por mês — menos que uma pizza.",
     },
     {
       tipo: "p",
@@ -94,7 +94,7 @@ export const artigo: Artigo = {
     {
       tipo: "destaque",
       titulo: "A conta que quase ninguém faz",
-      texto: "Entre uma barbearia de R$ 40 e uma de R$ 50, a diferença é de cerca de R$ 14 por mês. Vale escolher pelo resultado, não pela tabela.",
+      texto: "Pagar R$ 55 em vez de R$ 40 por corte custa cerca de R$ 21 a mais por mês. Vale escolher pelo resultado, não pela tabela.",
     },
     { tipo: "h2", texto: "O que perguntar antes de agendar" },
     {
