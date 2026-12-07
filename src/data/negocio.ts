@@ -218,3 +218,11 @@ export function horarioLegivel(h: (typeof negocio.horarios)[number]): string {
     ? `${h.abre} às ${h.fecha}`
     : "Fechado";
 }
+
+/**
+ * Link do WhatsApp do atendimento com a mensagem já escrita. A frase
+ * "vim pelo site" deixa claro para a barbearia de onde veio o contato.
+ */
+export function whatsappComMensagem(texto: string): string {
+  return `https://wa.me/${negocio.whatsapp}?text=${encodeURIComponent(texto)}`;
+}
